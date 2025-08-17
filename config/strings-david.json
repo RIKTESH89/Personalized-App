@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "TechFlow",
+      "user": {
+        "name": "David Chen",
+        "weather": "Perfect coding weather"
+      },
+      "subtitle": "Developer-optimized task management",
+      "bottomText": "Code your way through the day",
+      "actions": {
+        "officeMeetings": "Sprint Planning",
+        "goToGym": "Rock Climbing",
+        "lateNightParty": "Hackathon Night"
+      },
+      "modes": {
+        "work": "Development",
+        "shopping": "Tech Store",
+        "exercise": "Adventure"
+      }
+    },
+    "work": {
+      "title": "Dev Environment",
+      "reachingWork": {
+        "title": "Remote work setup",
+        "time": "Starting in 8 mins"
+      },
+      "progressTracking": {
+        "title": "Sprint progress tracking",
+        "emails": "12 code review notifications",
+        "tickets": "9 GitHub issues (In Review)"
+      },
+      "collegeParty": {
+        "title": "Tech meetup at 7:30 PM",
+        "pickDress": "Casual developer attire",
+        "traffic": "Working from home today"
+      },
+      "workApps": {
+        "title": "Dev Tools:",
+        "apps": {
+          "shub": "GITHUB",
+          "retails": "DOCKER",
+          "inbox": "SLACK"
+        }
+      },
+      "careYourself": {
+        "title": "Developer wellness:",
+        "joke": {
+          "label": "Debug humor:",
+          "text": "Why do programmers prefer dark mode? Because light attracts bugs!"
+        },
+        "buttons": {
+          "water": "Coffee",
+          "stretch": "Eyes Rest"
+        }
+      }
+    },
+    "gym": {
+      "title": "Adventure Zone",
+      "location": {
+        "distance": "Climbing gym is 4.2 Km away",
+        "timeToStart": "Your session begins in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "Electric bike at 35%",
+        "fillFuel": "Charge bike before heading out",
+        "nearestPump": "Charging station 2.8 Kms away"
+      },
+      "sleepWarning": {
+        "title": "Late coding session yesterday",
+        "adviceTitle": "Safe climbing tips:",
+        "advice": {
+          "noHeavyLifting": "Start with easier routes",
+          "drinkWater": "Energy drinks available"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Adrenaline Playlist:",
+        "songs": {
+          "song1": "Electronic Beats",
+          "song2": "Gaming OST",
+          "song3": "Synthwave Mix"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Tech Marketplace",
+      "quickShopping": {
+        "title": "Quick Tech Browse",
+        "groceries": "Energy drinks & developer snacks",
+        "delivery": "Express tech delivery"
+      },
+      "orders": {
+        "title": "Your Tech Orders",
+        "arrivingToday": "New mechanical keyboard arriving",
+        "outForDelivery": "Graphics card upgrade shipped"
+      },
+      "paymentDue": {
+        "title": "Payment Alerts",
+        "creditCard": "Tech purchases: $2,156.40",
+        "dueDate": "Due in 1 week"
+      },
+      "categories": {
+        "title": "Tech Categories:",
+        "food": "ENERGY",
+        "fashion": "MERCH",
+        "tech": "HARDWARE"
+      },
+      "featuredProducts": {
+        "title": "Developer Essentials",
+        "products": {
+          "headphones": {
+            "name": "Developer Headphones Pro",
+            "rating": "4.9 (12.5k reviews)",
+            "price": "$199.99"
+          },
+          "smartwatch": {
+            "name": "Coding Companion Watch",
+            "rating": "4.6 (3.7k reviews)",
+            "price": "$349.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Developer Shopping Tips:",
+        "tips": {
+          "comparePrices": "Tech price comparison engines",
+          "checkCoupons": "Developer discount codes",
+          "readReviews": "Technical review analysis"
+        },
+        "buttons": {
+          "coupons": "Dev Deals",
+          "wishlist": "Wishlist ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Undo",
+      "home": "Root",
+      "notFound": "404 - Screen not found.",
+      "goHome": "Navigate to root!"
+    },
+    "buttons": {
+      "save": "Commit",
+      "cancel": "Rollback",
+      "delete": "Remove",
+      "confirm": "Deploy",
+      "retry": "Rebuild"
+    },
+    "loading": {
+      "default": "Compiling...",
+      "saving": "Pushing changes...",
+      "processing": "Running scripts..."
+    },
+    "errors": {
+      "network": "Connection timeout",
+      "generic": "Runtime error",
+      "notFound": "Module not found"
+    }
+  },
+  "meta": {
+    "version": "4.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-28"
+  }
+}

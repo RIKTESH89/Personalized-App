@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "HealthSync",
+      "user": {
+        "name": "Sarah Johnson",
+        "weather": "Perfect for outdoor activities"
+      },
+      "subtitle": "Your wellness journey companion",
+      "bottomText": "Balance mind, body, and spirit",
+      "actions": {
+        "officeMeetings": "Patient Consultations",
+        "goToGym": "CrossFit Training",
+        "lateNightParty": "Wellness Workshop"
+      },
+      "modes": {
+        "work": "Healthcare",
+        "shopping": "Wellness Store",
+        "exercise": "Training"
+      }
+    },
+    "work": {
+      "title": "Medical Hub",
+      "reachingWork": {
+        "title": "Commute to clinic",
+        "time": "In 18 mins"
+      },
+      "progressTracking": {
+        "title": "Patient schedule review",
+        "emails": "5 medical reports pending",
+        "tickets": "8 patient follow-ups (Priority)"
+      },
+      "collegeParty": {
+        "title": "Medical conference at 6 PM",
+        "pickDress": "Professional medical attire",
+        "traffic": "Route clear via hospital district"
+      },
+      "workApps": {
+        "title": "Medical Apps:",
+        "apps": {
+          "shub": "EMR",
+          "retails": "LABS",
+          "inbox": "PATIENTS"
+        }
+      },
+      "careYourself": {
+        "title": "Self-care reminder:",
+        "joke": {
+          "label": "Medical humor:",
+          "text": "Why did the doctor carry a red pen? In case they needed to draw blood!"
+        },
+        "buttons": {
+          "water": "Vitamins",
+          "stretch": "Posture"
+        }
+      }
+    },
+    "gym": {
+      "title": "Training Center",
+      "location": {
+        "distance": "CrossFit box is 2.1 Km away",
+        "timeToStart": "WOD starts in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "Hybrid car at 45%",
+        "fillFuel": "Eco-friendly fuel stop needed",
+        "nearestPump": "Green station 1.5 Kms away"
+      },
+      "sleepWarning": {
+        "title": "Night shift completed",
+        "adviceTitle": "Recovery training today:",
+        "advice": {
+          "noHeavyLifting": "Light mobility and stretching",
+          "drinkWater": "Electrolyte replenishment"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Training Motivation:",
+        "songs": {
+          "song1": "High Intensity",
+          "song2": "Pump Up",
+          "song3": "Endurance Mix"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Wellness Market",
+      "quickShopping": {
+        "title": "Health Essentials",
+        "groceries": "Organic produce & supplements",
+        "delivery": "Fresh delivery within 30 mins"
+      },
+      "orders": {
+        "title": "Your Wellness Orders",
+        "arrivingToday": "Protein supplements arriving",
+        "outForDelivery": "Organic meal kit delivered"
+      },
+      "paymentDue": {
+        "title": "Health Investments",
+        "creditCard": "Wellness purchases: $456.20",
+        "dueDate": "Due in 4 days"
+      },
+      "categories": {
+        "title": "Wellness Categories:",
+        "food": "NUTRITION",
+        "fashion": "ACTIVEWEAR",
+        "tech": "FITNESS"
+      },
+      "featuredProducts": {
+        "title": "Health & Fitness",
+        "products": {
+          "headphones": {
+            "name": "Workout Wireless Buds",
+            "rating": "4.8 (6.4k reviews)",
+            "price": "$159.99"
+          },
+          "smartwatch": {
+            "name": "Health Monitor Pro",
+            "rating": "4.9 (9.2k reviews)",
+            "price": "$399.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Healthy Shopping Tips:",
+        "tips": {
+          "comparePrices": "Health product price tracking",
+          "checkCoupons": "Wellness membership discounts",
+          "readReviews": "Medical professional recommendations"
+        },
+        "buttons": {
+          "coupons": "Health Deals",
+          "wishlist": "Health List ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Return",
+      "home": "Wellness Hub",
+      "notFound": "Path not found.",
+      "goHome": "Return to wellness hub!"
+    },
+    "buttons": {
+      "save": "Record",
+      "cancel": "Cancel",
+      "delete": "Clear",
+      "confirm": "Confirm",
+      "retry": "Retry"
+    },
+    "loading": {
+      "default": "Loading health data...",
+      "saving": "Saving health record...",
+      "processing": "Analyzing data..."
+    },
+    "errors": {
+      "network": "Connection error",
+      "generic": "Health system error",
+      "notFound": "Record not found"
+    }
+  },
+  "meta": {
+    "version": "5.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-28"
+  }
+}

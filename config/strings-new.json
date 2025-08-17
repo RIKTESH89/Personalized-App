@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "FocusFlow",
+      "user": {
+        "name": "Alex Rivera",
+        "weather": "Cool and energizing day"
+      },
+      "subtitle": "Smart recommendations powered by AI",
+      "bottomText": "Tap these options to navigate efficiently",
+      "actions": {
+        "officeMeetings": "Team Standups",
+        "goToGym": "Fitness Session",
+        "lateNightParty": "Evening Social Event"
+      },
+      "modes": {
+        "work": "Productivity",
+        "shopping": "Commerce",
+        "exercise": "Wellness"
+      }
+    },
+    "work": {
+      "title": "Productivity Hub",
+      "reachingWork": {
+        "title": "Commute to office",
+        "time": "In 12 mins"
+      },
+      "progressTracking": {
+        "title": "Daily task review reminder",
+        "emails": "4 urgent emails",
+        "tickets": "5 GitHub issues (Active)"
+      },
+      "collegeParty": {
+        "title": "Networking event at 6:30 PM",
+        "pickDress": "Select professional attire",
+        "traffic": "Light traffic expected"
+      },
+      "workApps": {
+        "title": "Productivity Tools:",
+        "apps": {
+          "shub": "TEAMS",
+          "retails": "ANALYTICS",
+          "inbox": "MESSAGES"
+        }
+      },
+      "careYourself": {
+        "title": "Self-care moment:",
+        "joke": {
+          "label": "Today's humor:",
+          "text": "Why don't scientists trust atoms? Because they make up everything!"
+        },
+        "buttons": {
+          "water": "Hydrate",
+          "stretch": "Move"
+        }
+      }
+    },
+    "gym": {
+      "title": "Wellness Center",
+      "location": {
+        "distance": "Fitness center is 1.8 Km away",
+        "timeToStart": "Your session begins in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "Vehicle charge at 15%",
+        "fillFuel": "Charge on route to center",
+        "nearestPump": "Nearest charging station is 2.1 Kms"
+      },
+      "sleepWarning": {
+        "title": "Insufficient rest detected",
+        "adviceTitle": "Optimize your workout:",
+        "advice": {
+          "noHeavyLifting": "Focus on light cardio today",
+          "drinkWater": "Stay consistently hydrated"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Workout Playlist Recommendations:",
+        "songs": {
+          "song1": "Energize Mix",
+          "song2": "Power Beats",
+          "song3": "Flow State"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Smart Shopping",
+      "quickShopping": {
+        "title": "Express Shopping",
+        "groceries": "Browse essentials & fresh items",
+        "delivery": "1-hour delivery available"
+      },
+      "orders": {
+        "title": "Your Purchases",
+        "arrivingToday": "3 packages arriving today",
+        "outForDelivery": "2 orders in transit"
+      },
+      "paymentDue": {
+        "title": "Financial Reminder",
+        "creditCard": "Monthly statement: $189.75",
+        "dueDate": "Due in 5 days"
+      },
+      "categories": {
+        "title": "Browse Categories:",
+        "food": "NUTRITION",
+        "fashion": "STYLE",
+        "tech": "GADGETS"
+      },
+      "featuredProducts": {
+        "title": "Trending Items",
+        "products": {
+          "headphones": {
+            "name": "Noise-Canceling Earbuds",
+            "rating": "4.9 (3.2k reviews)",
+            "price": "$129.99"
+          },
+          "smartwatch": {
+            "name": "Fitness Tracker Pro",
+            "rating": "4.7 (8.1k reviews)",
+            "price": "$249.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Shopping Intelligence:",
+        "tips": {
+          "comparePrices": "Price match across platforms",
+          "checkCoupons": "Apply available discounts automatically",
+          "readReviews": "AI-powered review analysis"
+        },
+        "buttons": {
+          "coupons": "Deals",
+          "wishlist": "Saved ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Return",
+      "home": "Dashboard",
+      "notFound": "Page not found.",
+      "goHome": "Return to dashboard!"
+    },
+    "buttons": {
+      "save": "Confirm",
+      "cancel": "Dismiss",
+      "delete": "Remove",
+      "confirm": "Proceed",
+      "retry": "Try Again"
+    },
+    "loading": {
+      "default": "Loading content...",
+      "saving": "Saving changes...",
+      "processing": "Processing request..."
+    },
+    "errors": {
+      "network": "Connection issue detected",
+      "generic": "An error occurred",
+      "notFound": "Content not available"
+    }
+  },
+  "meta": {
+    "version": "2.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-28"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "CreativeSpace",
+      "user": {
+        "name": "James Wilson",
+        "weather": "Inspiring creative weather"
+      },
+      "subtitle": "Where creativity meets productivity",
+      "bottomText": "Design your perfect creative day",
+      "actions": {
+        "officeMeetings": "Creative Brainstorm",
+        "goToGym": "Dance Studio",
+        "lateNightParty": "Art Exhibition"
+      },
+      "modes": {
+        "work": "Studio",
+        "shopping": "Art Supplies",
+        "exercise": "Movement"
+      }
+    },
+    "work": {
+      "title": "Creative Studio",
+      "reachingWork": {
+        "title": "Journey to design studio",
+        "time": "In 25 mins"
+      },
+      "progressTracking": {
+        "title": "Project milestone review",
+        "emails": "7 client feedback emails",
+        "tickets": "4 design revisions (Active)"
+      },
+      "collegeParty": {
+        "title": "Design showcase at 7 PM",
+        "pickDress": "Creative casual attire",
+        "traffic": "Scenic route recommended"
+      },
+      "workApps": {
+        "title": "Creative Tools:",
+        "apps": {
+          "shub": "ADOBE",
+          "retails": "SKETCH",
+          "inbox": "BEHANCE"
+        }
+      },
+      "careYourself": {
+        "title": "Creative wellness:",
+        "joke": {
+          "label": "Art humor:",
+          "text": "Why don't artists ever win races? Because they always draw!"
+        },
+        "buttons": {
+          "water": "Inspiration",
+          "stretch": "Create"
+        }
+      }
+    },
+    "gym": {
+      "title": "Movement Studio",
+      "location": {
+        "distance": "Dance studio is 3.8 Km away",
+        "timeToStart": "Your class begins in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "Scooter battery at 60%",
+        "fillFuel": "Charge at studio location",
+        "nearestPump": "Charging dock at destination"
+      },
+      "sleepWarning": {
+        "title": "Creative late night session",
+        "adviceTitle": "Gentle movement today:",
+        "advice": {
+          "noHeavyLifting": "Focus on flow and rhythm",
+          "drinkWater": "Stay creatively hydrated"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Creative Movement Sounds:",
+        "songs": {
+          "song1": "Jazz Fusion",
+          "song2": "World Beats",
+          "song3": "Ambient Flow"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Creative Market",
+      "quickShopping": {
+        "title": "Art Supplies Express",
+        "groceries": "Artisan foods & creative fuel",
+        "delivery": "Creative supplies same-day"
+      },
+      "orders": {
+        "title": "Your Creative Orders",
+        "arrivingToday": "Professional art supplies arriving",
+        "outForDelivery": "Digital drawing tablet shipped"
+      },
+      "paymentDue": {
+        "title": "Creative Investments",
+        "creditCard": "Art supplies: $678.35",
+        "dueDate": "Due in 6 days"
+      },
+      "categories": {
+        "title": "Creative Categories:",
+        "food": "ARTISAN",
+        "fashion": "DESIGNER",
+        "tech": "CREATIVE"
+      },
+      "featuredProducts": {
+        "title": "Creative Essentials",
+        "products": {
+          "headphones": {
+            "name": "Studio Monitor Headphones",
+            "rating": "4.9 (4.8k reviews)",
+            "price": "$299.99"
+          },
+          "smartwatch": {
+            "name": "Creative Workflow Watch",
+            "rating": "4.7 (2.9k reviews)",
+            "price": "$449.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Creative Shopping Guide:",
+        "tips": {
+          "comparePrices": "Art supply price comparison",
+          "checkCoupons": "Creative professional discounts",
+          "readReviews": "Artist community recommendations"
+        },
+        "buttons": {
+          "coupons": "Art Deals",
+          "wishlist": "Inspiration ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Previous",
+      "home": "Creative Hub",
+      "notFound": "Inspiration not found.",
+      "goHome": "Return to creative hub!"
+    },
+    "buttons": {
+      "save": "Capture",
+      "cancel": "Discard",
+      "delete": "Erase",
+      "confirm": "Publish",
+      "retry": "Recreate"
+    },
+    "loading": {
+      "default": "Generating inspiration...",
+      "saving": "Capturing creation...",
+      "processing": "Rendering vision..."
+    },
+    "errors": {
+      "network": "Creative block detected",
+      "generic": "Inspiration error",
+      "notFound": "Vision not found"
+    }
+  },
+  "meta": {
+    "version": "6.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-28"
+  }
+}

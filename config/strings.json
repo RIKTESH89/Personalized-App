@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "LifeSync",
+      "user": {
+        "name": "John Smith",
+        "weather": "Warm and beautiful day"
+      },
+      "subtitle": "Several recommendations as options to click on",
+      "bottomText": "Click on these buttons to open new screen",
+      "actions": {
+        "officeMeetings": "Office Meetings",
+        "goToGym": "Go to Gym",
+        "lateNightParty": "Late night club party"
+      },
+      "modes": {
+        "work": "Work",
+        "shopping": "Shopping",
+        "exercise": "Exercise"
+      }
+    },
+    "work": {
+      "title": "Work Mode",
+      "reachingWork": {
+        "title": "Reaching work",
+        "time": "In 15 mins"
+      },
+      "progressTracking": {
+        "title": "Reminder to track progress at work",
+        "emails": "6 emails pending",
+        "tickets": "7 Jira tickets (In progress)"
+      },
+      "collegeParty": {
+        "title": "College party at 7 PM",
+        "pickDress": "Pick dress for today",
+        "traffic": "Traffic will be moderate"
+      },
+      "workApps": {
+        "title": "Work Apps:",
+        "apps": {
+          "shub": "SHUB",
+          "retails": "RETAILS",
+          "inbox": "INBOX"
+        }
+      },
+      "careYourself": {
+        "title": "Care yourself:",
+        "joke": {
+          "label": "Joke:",
+          "text": "When chemists die, we barium."
+        },
+        "buttons": {
+          "water": "Water",
+          "stretch": "Stretch"
+        }
+      }
+    },
+    "gym": {
+      "title": "Gym Session",
+      "location": {
+        "distance": "Gym is 2.7 Km away",
+        "timeToStart": "Your slot starts in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "Bike Fuel is at 10%",
+        "fillFuel": "Fill fuel on the way to Gym",
+        "nearestPump": "Nearest Petrol Pump is 3.2 Kms"
+      },
+      "sleepWarning": {
+        "title": "Less sleep yesterday",
+        "adviceTitle": "Avoid Gym injuries:",
+        "advice": {
+          "noHeavyLifting": "Don't do heavy lifting",
+          "drinkWater": "Keep drinking water"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Music Suggestions for Gym:",
+        "songs": {
+          "song1": "Song 1",
+          "song2": "Song 2",
+          "song3": "Song 3"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Shopping Mode",
+      "quickShopping": {
+        "title": "Quick Shopping",
+        "groceries": "Search for groceries & essentials",
+        "delivery": "2-hour delivery available"
+      },
+      "orders": {
+        "title": "Your Orders",
+        "arrivingToday": "2 orders arriving today",
+        "outForDelivery": "1 order out for delivery"
+      },
+      "paymentDue": {
+        "title": "Payment Due",
+        "creditCard": "Credit card bill: $247.50",
+        "dueDate": "Due in 3 days"
+      },
+      "categories": {
+        "title": "Shop by Category:",
+        "food": "FOOD",
+        "fashion": "FASHION",
+        "tech": "TECH"
+      },
+      "featuredProducts": {
+        "title": "Featured Products",
+        "products": {
+          "headphones": {
+            "name": "Wireless Headphones",
+            "rating": "4.8 (2.1k reviews)",
+            "price": "$89.99"
+          },
+          "smartwatch": {
+            "name": "Smart Watch Series 8",
+            "rating": "4.9 (5.2k reviews)",
+            "price": "$299.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Smart Shopping Tips:",
+        "tips": {
+          "comparePrices": "Compare prices across stores",
+          "checkCoupons": "Check for coupon codes before checkout",
+          "readReviews": "Read reviews for better decisions"
+        },
+        "buttons": {
+          "coupons": "Coupons",
+          "wishlist": "Wishlist ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Back",
+      "home": "Home",
+      "notFound": "This screen doesn't exist.",
+      "goHome": "Go to home screen!"
+    },
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "confirm": "Confirm",
+      "retry": "Retry"
+    },
+    "loading": {
+      "default": "Loading...",
+      "saving": "Saving...",
+      "processing": "Processing..."
+    },
+    "errors": {
+      "network": "Network connection error",
+      "generic": "Something went wrong",
+      "notFound": "Item not found"
+    }
+  },
+  "meta": {
+    "version": "1.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-27"
+  }
+}

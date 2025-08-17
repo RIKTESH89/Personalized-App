@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "EcoLife",
+      "user": {
+        "name": "Emma Thompson",
+        "weather": "Sustainable sunny day"
+      },
+      "subtitle": "Living mindfully, impacting positively",
+      "bottomText": "Every choice matters for our planet",
+      "actions": {
+        "officeMeetings": "Sustainability Summit",
+        "goToGym": "Nature Hike",
+        "lateNightParty": "Environmental Fundraiser"
+      },
+      "modes": {
+        "work": "Green Office",
+        "shopping": "Eco Market",
+        "exercise": "Outdoors"
+      }
+    },
+    "work": {
+      "title": "Sustainability Center",
+      "reachingWork": {
+        "title": "Bike to eco-office",
+        "time": "In 22 mins"
+      },
+      "progressTracking": {
+        "title": "Environmental impact tracking",
+        "emails": "6 sustainability reports",
+        "tickets": "5 green initiatives (In Progress)"
+      },
+      "collegeParty": {
+        "title": "Climate action event at 6:30 PM",
+        "pickDress": "Sustainable fashion choice",
+        "traffic": "Eco-friendly route available"
+      },
+      "workApps": {
+        "title": "Green Tools:",
+        "apps": {
+          "shub": "CARBON",
+          "retails": "RECYCLE",
+          "inbox": "IMPACT"
+        }
+      },
+      "careYourself": {
+        "title": "Earth-friendly wellness:",
+        "joke": {
+          "label": "Eco humor:",
+          "text": "Why don't trees ever feel lonely? Because they're always branching out!"
+        },
+        "buttons": {
+          "water": "Filtered H2O",
+          "stretch": "Garden Time"
+        }
+      }
+    },
+    "gym": {
+      "title": "Nature Fitness",
+      "location": {
+        "distance": "Trail entrance is 5.2 Km away",
+        "timeToStart": "Your hike starts in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "E-bike at 80% charge",
+        "fillFuel": "Solar charging station available",
+        "nearestPump": "Green energy station 0.8 Kms"
+      },
+      "sleepWarning": {
+        "title": "Early sustainability meeting",
+        "adviceTitle": "Mindful outdoor activity:",
+        "advice": {
+          "noHeavyLifting": "Gentle nature walk recommended",
+          "drinkWater": "Bring reusable water bottle"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Nature Sounds:",
+        "songs": {
+          "song1": "Forest Birds",
+          "song2": "Mountain Stream",
+          "song3": "Wind in Trees"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Eco Marketplace",
+      "quickShopping": {
+        "title": "Sustainable Shopping",
+        "groceries": "Local organic & zero-waste items",
+        "delivery": "Carbon-neutral delivery"
+      },
+      "orders": {
+        "title": "Your Eco Orders",
+        "arrivingToday": "Bamboo products arriving",
+        "outForDelivery": "Solar gadgets in transit"
+      },
+      "paymentDue": {
+        "title": "Green Investments",
+        "creditCard": "Eco purchases: $334.15",
+        "dueDate": "Due in 7 days"
+      },
+      "categories": {
+        "title": "Sustainable Categories:",
+        "food": "ORGANIC",
+        "fashion": "ETHICAL",
+        "tech": "RENEWABLE"
+      },
+      "featuredProducts": {
+        "title": "Eco-Friendly Selection",
+        "products": {
+          "headphones": {
+            "name": "Bamboo Wireless Headphones",
+            "rating": "4.8 (3.1k reviews)",
+            "price": "$179.99"
+          },
+          "smartwatch": {
+            "name": "Solar-Powered Smartwatch",
+            "rating": "4.9 (7.6k reviews)",
+            "price": "$359.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Mindful Shopping Tips:",
+        "tips": {
+          "comparePrices": "Sustainability impact comparison",
+          "checkCoupons": "Green living member discounts",
+          "readReviews": "Environmental impact reviews"
+        },
+        "buttons": {
+          "coupons": "Green Deals",
+          "wishlist": "Eco List ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Return",
+      "home": "Eco Hub",
+      "notFound": "Path not sustainable.",
+      "goHome": "Return to eco hub!"
+    },
+    "buttons": {
+      "save": "Preserve",
+      "cancel": "Recycle",
+      "delete": "Compost",
+      "confirm": "Sustain",
+      "retry": "Renew"
+    },
+    "loading": {
+      "default": "Growing sustainably...",
+      "saving": "Preserving changes...",
+      "processing": "Calculating impact..."
+    },
+    "errors": {
+      "network": "Connection needs renewal",
+      "generic": "Sustainability error",
+      "notFound": "Resource not renewable"
+    }
+  },
+  "meta": {
+    "version": "7.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-28"
+  }
+}

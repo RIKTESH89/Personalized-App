@@ -1,0 +1,168 @@
+{
+  "screens": {
+    "home": {
+      "title": "WorkFlow Pro",
+      "user": {
+        "name": "Maria Gonzalez",
+        "weather": "Sunny and productive day"
+      },
+      "subtitle": "Personalized workflow recommendations",
+      "bottomText": "Navigate your day with precision",
+      "actions": {
+        "officeMeetings": "Client Presentations",
+        "goToGym": "Yoga Session",
+        "lateNightParty": "Art Gallery Opening"
+      },
+      "modes": {
+        "work": "Business",
+        "shopping": "Marketplace",
+        "exercise": "Mindfulness"
+      }
+    },
+    "work": {
+      "title": "Business Central",
+      "reachingWork": {
+        "title": "Drive to downtown office",
+        "time": "In 20 mins"
+      },
+      "progressTracking": {
+        "title": "Weekly milestone check",
+        "emails": "8 client responses needed",
+        "tickets": "3 urgent proposals (Pending)"
+      },
+      "collegeParty": {
+        "title": "Industry conference at 8 PM",
+        "pickDress": "Choose business formal",
+        "traffic": "Heavy traffic anticipated"
+      },
+      "workApps": {
+        "title": "Business Suite:",
+        "apps": {
+          "shub": "SALES",
+          "retails": "CRM",
+          "inbox": "CALLS"
+        }
+      },
+      "careYourself": {
+        "title": "Wellness break:",
+        "joke": {
+          "label": "Motivation:",
+          "text": "Success is not final, failure is not fatal: it is the courage to continue that counts."
+        },
+        "buttons": {
+          "water": "Tea",
+          "stretch": "Breathe"
+        }
+      }
+    },
+    "gym": {
+      "title": "Mindful Movement",
+      "location": {
+        "distance": "Yoga studio is 3.5 Km away",
+        "timeToStart": "Your class starts in {time} mins"
+      },
+      "bikeFuel": {
+        "title": "Car fuel at 25%",
+        "fillFuel": "Refuel before studio visit",
+        "nearestPump": "Gas station is 1.8 Kms"
+      },
+      "sleepWarning": {
+        "title": "Busy week detected",
+        "adviceTitle": "Gentle practice today:",
+        "advice": {
+          "noHeavyLifting": "Focus on stretching and meditation",
+          "drinkWater": "Herbal tea for hydration"
+        }
+      },
+      "musicSuggestions": {
+        "title": "Meditation Sounds:",
+        "songs": {
+          "song1": "Ocean Waves",
+          "song2": "Forest Rain",
+          "song3": "Zen Garden"
+        }
+      }
+    },
+    "shopping": {
+      "title": "Premium Shopping",
+      "quickShopping": {
+        "title": "Executive Shopping",
+        "groceries": "Organic & gourmet selections",
+        "delivery": "Same-day premium delivery"
+      },
+      "orders": {
+        "title": "Your Orders",
+        "arrivingToday": "1 luxury item arriving",
+        "outForDelivery": "Business supplies en route"
+      },
+      "paymentDue": {
+        "title": "Financial Summary",
+        "creditCard": "Business card: $1,247.90",
+        "dueDate": "Due in 2 days"
+      },
+      "categories": {
+        "title": "Premium Categories:",
+        "food": "GOURMET",
+        "fashion": "LUXURY",
+        "tech": "PREMIUM"
+      },
+      "featuredProducts": {
+        "title": "Executive Selection",
+        "products": {
+          "headphones": {
+            "name": "Professional Audio Suite",
+            "rating": "4.9 (1.8k reviews)",
+            "price": "$399.99"
+          },
+          "smartwatch": {
+            "name": "Business Smartwatch Elite",
+            "rating": "4.8 (4.3k reviews)",
+            "price": "$599.99"
+          }
+        }
+      },
+      "shoppingTips": {
+        "title": "Smart Business Shopping:",
+        "tips": {
+          "comparePrices": "Enterprise pricing comparison",
+          "checkCoupons": "Business discount programs",
+          "readReviews": "Professional recommendations"
+        },
+        "buttons": {
+          "coupons": "Corporate",
+          "wishlist": "Favorites ({count})"
+        }
+      }
+    }
+  },
+  "common": {
+    "navigation": {
+      "back": "Previous",
+      "home": "Command Center",
+      "notFound": "Resource unavailable.",
+      "goHome": "Return to command center!"
+    },
+    "buttons": {
+      "save": "Execute",
+      "cancel": "Abort",
+      "delete": "Eliminate",
+      "confirm": "Authorize",
+      "retry": "Reattempt"
+    },
+    "loading": {
+      "default": "Processing...",
+      "saving": "Executing...",
+      "processing": "Computing..."
+    },
+    "errors": {
+      "network": "Network disruption",
+      "generic": "System error",
+      "notFound": "Resource missing"
+    }
+  },
+  "meta": {
+    "version": "3.0.0",
+    "language": "en",
+    "lastUpdated": "2025-01-28"
+  }
+}
